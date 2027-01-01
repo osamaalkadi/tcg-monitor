@@ -6,15 +6,15 @@
     "site": "ebgames",
     "cart_url": null,
     "image": null,
-    "checked_at": "2026-12-31T22:26:56.832357+00:00"
+    "checked_at": "2027-01-01T03:00:17.097166+00:00"
   },
   "https://www.jbhifi.com.au/collections/collectibles-merchandise/pokemon-trading-cards": {
     "name": "JB Hi-Fi - Pokemon Mega Evolution",
-    "status": "preorder",
+    "status": "oos",
     "price": "Minimum",
     "site": "jbhifi",
     "cart_url": null,
     "image": null,
-    "checked_at": "2026-12-31T22:27:01.338101+00:00"
+    "checked_at": "2027-01-01T03:00:23.461563+00:00"
   }
 }
